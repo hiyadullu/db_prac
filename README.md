@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/hiyadullu/db_prac/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/hiyadullu/db_prac/tree/master/2029-stone-game-ix) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/hiyadullu/db_prac/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
+| [3360-stone-removal-game](https://github.com/hiyadullu/db_prac/tree/master/3360-stone-removal-game) |
 | [3525-find-x-value-of-array-ii](https://github.com/hiyadullu/db_prac/tree/master/3525-find-x-value-of-array-ii) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/hiyadullu/db_prac/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/hiyadullu/db_prac/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/hiyadullu/db_prac/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3360-stone-removal-game](https://github.com/hiyadullu/db_prac/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/hiyadullu/db_prac/tree/master/3498-reverse-degree-of-a-string) |
 ## Binary Search
 |  |
